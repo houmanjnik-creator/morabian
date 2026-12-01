@@ -1,5 +1,5 @@
-﻿#define MyAppName "BankMorabianFardis"
-#define MyAppVersion "1.0.0"
+#define MyAppName "BankMorabianFardis"
+#define MyAppVersion "1.3.0"
 #define MyAppPublisher "سازمان فرهنگی شهرداری فردیس"
 [Setup]
 AppId={{A94D5E35-88B4-4F6D-8B7A-BC8A5C4C9021}
